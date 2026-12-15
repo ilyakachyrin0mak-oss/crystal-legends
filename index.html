@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09091b">
+<meta name="description" content="Crystal Legends — Minecraft Survival сервер версии 1.21. Присоединяйся к приключению!">
+<title>Crystal Legends — Minecraft Server</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#09091b;--panel:#11132b;--panel2:#171a38;--purple:#9b6cff;--blue:#55c7ff;--text:#f6f3ff;--muted:#a9a8c7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#34205f 0,transparent 55%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#b8a5ff 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;border-bottom:1px solid #ffffff12}
+.brand{font-weight:800;letter-spacing:.08em;display:flex;align-items:center;gap:11px}.gem{font-size:27px;filter:drop-shadow(0 0 12px #9b6cff)}
+.links{display:flex;gap:28px;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;position:relative;padding:90px 0 80px}
+.hero:before,.hero:after{content:"";position:absolute;width:260px;height:340px;top:125px;opacity:.48;filter:drop-shadow(0 0 28px #8b5cff);background:linear-gradient(145deg,#d9caff,#8757f7 45%,#3e9bff);clip-path:polygon(50% 0,90% 27%,76% 82%,50% 100%,18% 80%,7% 29%)}
+.hero:before{left:3%;transform:rotate(-17deg) scale(.7)}.hero:after{right:3%;transform:rotate(18deg) scale(.82);background:linear-gradient(145deg,#c7f5ff,#55c7ff 50%,#6551db)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #9b6cff55;border-radius:99px;background:#9b6cff12;color:#d9caff;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.065em;margin:24px 0 18px;font-weight:800}
+.gradient{background:linear-gradient(100deg,#d6baff,#9b75ff 48%,#63d3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:570px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.8}
+.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:32px}
+.btn{border:0;border-radius:13px;padding:15px 23px;font:800 14px Manrope;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.primary{color:#100d24;background:linear-gradient(100deg,#c5a5ff,#70d5ff);box-shadow:0 10px 35px #8d68ff38}
+.secondary{color:white;background:#ffffff0b;border:1px solid #ffffff25}
+.ipbox{margin:38px auto 0;width:min(470px,100%);padding:16px 18px;background:#10122bd9;border:1px solid #a68aff45;border-radius:17px;box-shadow:0 0 50px #744dff18}
+.ip-label{font-size:10px;letter-spacing:.18em;color:#a9a8c7;font-weight:800}.ip-line{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:7px}
+.ip{font-size:clamp(15px,3vw,19px);font-weight:800;overflow-wrap:anywhere}.copy{background:#9b6cff1c;border:1px solid #9b6cff66;color:#d9caff;border-radius:10px;padding:10px 13px;font-weight:800;cursor:pointer;white-space:nowrap}
+section{padding:75px 0;position:relative}.section-head{text-align:center;margin-bottom:35px}.kicker{color:#9e87ed;text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:800}.section-head h2{font-size:clamp(30px,5vw,43px);margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border:1px solid #ffffff13;background:linear-gradient(145deg,#171936dd,#101126dd);border-radius:19px;min-height:180px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#9b6cff66;box-shadow:0 15px 40px #0004}.card-icon{font-size:30px}.card h3{margin:16px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:17px}.info .card{min-height:unset}.tag{display:inline-block;margin-top:13px;color:#cbbaff;background:#9b6cff1b;border:1px solid #9b6cff38;padding:6px 10px;border-radius:99px;font-size:11px;font-weight:800}
+.join{padding:45px 25px;text-align:center;border-radius:25px;border:1px solid #a68aff44;background:radial-gradient(ellipse at 50% 0,#6845a944,transparent 65%),#12132b}
+.join h2{font-size:clamp(30px,5vw,44px);margin:0 0 12px}.join p{color:var(--muted);margin:0 auto 25px;max-width:530px;line-height:1.7}
+footer{padding:30px 0 40px;color:#8584a6;font-size:12px;text-align:center;border-top:1px solid #ffffff12}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#242047;color:white;padding:12px 18px;border:1px solid #a68aff66;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:5;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.links{gap:13px;font-size:12px}.hero:before,.hero:after{width:120px;height:170px;top:90px;opacity:.22}.hero{min-height:600px}.grid{grid-template-columns:1fr}.info{grid-template-columns:1fr}section{padding:55px 0}}
+@media(max-width:440px){nav{height:68px}.links a:nth-child(2){display:none}.brand{font-size:13px}.wrap{width:min(100% - 28px,1120px)}.ip-line{align-items:flex-start}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <a class="brand" href="#home"><span class="gem">💎</span> CRYSTAL LEGENDS</a>
+  <div class="links"><a href="#about">О сервере</a><a href="#features">Возможности</a><a href="#join">Как зайти</a></div>
+</nav>
+<main id="home">
+  <header class="hero wrap">
+    <div>
+      <div class="eyebrow">✦ Minecraft Survival · 1.21</div>
+      <h1>ТВОЯ ЛЕГЕНДА<br><span class="gradient">НАЧИНАЕТСЯ</span></h1>
+      <p class="lead">Открой новый мир приключений на Crystal Legends. Строй, исследуй, развивайся и создавай свою историю вместе с другими игроками.</p>
+      <div class="actions">
+        <a class="btn primary" href="#join">⚔ Начать играть</a>
+        <a class="btn secondary" href="#about">Узнать о сервере</a>
+      </div>
+      <div class="ipbox">
+        <div class="ip-label">АДРЕС СЕРВЕРА</div>
+        <div class="ip-line"><span class="ip" id="serverIp">crystallegends824.mcsh.gg</span><button class="copy" id="copyBtn">Копировать</button></div>
+      </div>
+    </div>
+  </header>
+  <section id="about" class="wrap">
+    <div class="section-head"><div class="kicker">Добро пожаловать</div><h2>Мир <span class="gradient">Crystal Legends</span></h2><p>Твой следующий большой мир ждёт тебя.</p></div>
+    <div class="info">
+      <article class="card"><div class="card-icon">🌌</div><h3>Своя история</h3><p>Исследуй мир, находи интересные места и создавай собственные приключения в режиме Survival.</p><span class="tag">SURVIVAL</span></article>
+      <article class="card"><div class="card-icon">💠</div><h3>Кристальная атмосфера</h3><p>Погрузись в атмосферу Crystal Legends и построй что-то по-настоящему легендарное.</p><span class="tag">CRYSTAL WORLD</span></article>
+    </div>
+  </section>
+  <section id="features" class="wrap">
+    <div class="section-head"><div class="kicker">Твои приключения</div><h2>Что тебя <span class="gradient">ждёт</span></h2><p>Начни с малого — создай собственную легенду.</p></div>
+    <div class="grid">
+      <article class="card"><div class="card-icon">⛏️</div><h3>Выживание</h3><p>Добывай ресурсы, создавай инструменты и развивай свою базу.</p></article>
+      <article class="card"><div class="card-icon">🏰</div><h3>Строительство</h3><p>Построй уютный дом, огромный замок или целый город.</p></article>
+      <article class="card"><div class="card-icon">🧭</div><h3>Исследование</h3><p>Отправляйся навстречу новым биомам, открытиям и приключениям.</p></article>
+    </div>
+  </section>
+  <section id="join" class="wrap">
+    <div class="join">
+      <div class="kicker">Присоединяйся к игре</div>
+      <h2>Готов стать <span class="gradient">легендой?</span></h2>
+      <p>Открой Minecraft версии 1.21, добавь сервер в список и отправляйся в приключение!</p>
+      <button class="btn primary" id="copyBtn2">💎 Скопировать IP сервера</button>
+      <p style="font-size:12px;margin:18px auto 0">Адрес: crystallegends824.mcsh.gg · Версия: 1.21</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">© 2026 Crystal Legends. Неофициальный сайт Minecraft-сервера.</footer>
+<div class="toast" id="toast">IP сервера скопирован!</div>
+<script>
+const ip='crystallegends824.mcsh.gg';
+async function copyIp(){
+  try{await navigator.clipboard.writeText(ip);showToast('IP сервера скопирован!')}
+  catch(e){const t=document.createElement('textarea');t.value=ip;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();showToast('IP сервера скопирован!')}
+}
+function showToast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}
+document.getElementById('copyBtn').addEventListener('click',copyIp);
+document.getElementById('copyBtn2').addEventListener('click',copyIp);
+</script>
+</body>
+</html>
